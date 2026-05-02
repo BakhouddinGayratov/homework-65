@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail of {{ book.title }}</title>
+</head>
+<body>
+
+    <h3>Title : {{ book.title }}</h3>
+    <p>Author : {{ book.author }}</p>
+    <p>Price : $ {{ book.price }}</p>
+    <p>Created at : {{ book.created_at }}</p>
+
+    <a href="{% url 'home' %}">Back</a>
+
+</body>
+</html>
